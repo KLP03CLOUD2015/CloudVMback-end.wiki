@@ -1,4 +1,4 @@
-# Back end (4 orang)
+# Back end (4 orang + 1 tester)
 * Workload Balancing XCPnya (tuliskan nama yg mengerjakan disini)
 * Konfigurasi XCP + API untuk front end (tuliskan nama yg mengerjakan disini)
 * Konfigurasi Web Server + API untuk front end (tuliskan nama yg mengerjakan disini)
