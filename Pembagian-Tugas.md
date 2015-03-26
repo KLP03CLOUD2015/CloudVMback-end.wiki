@@ -2,5 +2,5 @@
 * Workload Balancing XCPnya (tuliskan nama yg mengerjakan disini)
 * Konfigurasi XCP + API untuk front end (tuliskan nama yg mengerjakan disini)
 * Konfigurasi Web Server + API untuk front end (tuliskan nama yg mengerjakan disini)
-* Database pengguna: sesuaikan data yang disimpan sesuaikan dengan inputan yg ada pada front end (tuliskan nama yg mengerjakan disini)
+* Database pengguna: sesuaikan data yang disimpan sesuaikan dengan inputan yg ada pada front end(rahmat)
 * Tester: uji coba fungsionalitas API dan sejenisnya (tuliskan nama yg mengerjakan disini)
