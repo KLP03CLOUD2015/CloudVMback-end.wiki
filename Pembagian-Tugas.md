@@ -1,6 +1,6 @@
 # Back end (4 orang + 1 tester)
 * Workload Balancing XCPnya (prana)
-* Konfigurasi XCP + API untuk front end (tuliskan nama yg mengerjakan disini)
+* Konfigurasi XCP + API untuk front end (Wilik)
 * Konfigurasi Web Server + API untuk front end (tuliskan nama yg mengerjakan disini)
 * Database pengguna: sesuaikan data yang disimpan sesuaikan dengan inputan yg ada pada front end(rahmat)
 * Tester: uji coba fungsionalitas API dan sejenisnya (tuliskan nama yg mengerjakan disini)
